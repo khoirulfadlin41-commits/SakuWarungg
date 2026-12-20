@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'catat_transaksi_page.dart';
+import 'catat_transaksi.dart';
 import 'core.dart';
 
 class DetailPelanggan extends StatefulWidget {

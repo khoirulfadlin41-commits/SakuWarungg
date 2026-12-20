@@ -95,7 +95,6 @@ class AppLogo extends StatelessWidget {
   }
 }
 
-/// Summary card reused across multiple screens.
 class RingkasanCard extends StatelessWidget {
   final String judul;
   final int nominal;
