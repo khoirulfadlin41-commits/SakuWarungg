@@ -1,11 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../models/pelanggan.dart';
-import '../models/transaksi.dart';
-import '../theme/app_theme.dart';
-import '../utils/formatters.dart';
-import '../widgets/ringkasan_card.dart';
 import 'catat_transaksi_page.dart';
+import 'core.dart';
 
 class DetailPelanggan extends StatefulWidget {
   final Pelanggan p;
